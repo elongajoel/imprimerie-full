@@ -1,0 +1,249 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poste de travail — Imprimerie · Finances</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="9467576e5b2e0d55===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0e0e0c',
+        'on-primary': '#f4f4f1',
+        'surface': '#f4f4f1',
+        'on-surface': '#0e0e0c',
+        'surface-card': '#ffffff',
+        'on-surface-card': '#0e0e0c',
+        'surface-subtle': '#ebebe6',
+        'on-surface-subtle': '#0e0e0c',
+        'on-surface-variant': '#6b6b63',
+        'outline': '#e1e1db',
+        'outline-strong': '#c8c7be',
+        'accent': '#b8820d',
+        'on-accent': '#0e0e0c',
+        'accent-container': '#ffeed9',
+        'on-accent-container': '#432c00',
+        'success': '#1d7a4a',
+        'on-success': '#ffffff',
+        'success-container': '#e6f5ed',
+        'on-success-container': '#00391e',
+        'error': '#b33a2b',
+        'on-error': '#ffffff',
+        'error-container': '#ffedea',
+        'on-error-container': '#8a1c11',
+        'focus': '#3360ff',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        '2xl': '32px',
+        '3xl': '48px',
+      },
+      fontFamily: {
+        'display': ['"Geist"', 'sans-serif'],
+        'headline': ['"Geist"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Geist Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-eyebrow': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'press': '100ms',
+        'panel-enter': '180ms',
+      },
+      transitionDelay: {
+        'press': '0ms',
+        'panel-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'press': 'ease-out',
+        'panel-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes inkSettle {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .ink-enter { animation: inkSettle 240ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .ink-enter-1 { animation-delay: 30ms; }
+    .ink-enter-2 { animation-delay: 60ms; }
+    .ink-enter-3 { animation-delay: 90ms; }
+    @media (prefers-reduced-motion: reduce) {
+      .ink-enter { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto px-lg py-xl flex flex-col gap-xl relative">
+    <header class="flex items-start justify-between gap-md ink-enter">
+      <div class="flex flex-col gap-xs">
+        <div class="flex items-center gap-sm">
+          <span class="w-2 h-2 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Bonjour Jeannette</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-sm">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">samedi 19 décembre</span>
+          <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-success-container text-on-success-container">
+            <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase">En ligne</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-sm shrink-0">
+        <a href="#file-attente" aria-label="Synchronisation en attente" class="relative inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-surface-card border border-outline transition-all duration-press ease-press hover:bg-surface-subtle hover:border-outline-strong active:translate-y-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">sync</span>
+          <span class="absolute top-2 right-2 w-[8px] h-[8px] rounded-full bg-error" aria-hidden="true"></span>
+        </a>
+        <!-- COMPONENT: button-icon -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Verrouiller le poste" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-surface-card text-on-surface-card border border-outline transition-all duration-press ease-press hover:bg-surface-subtle hover:border-outline-strong active:translate-y-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus">
+          <span class="material-symbols-outlined text-[20px]">lock</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex flex-col gap-xl flex-1">
+      <!-- COMPONENT: searchbar-standard -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="ink-enter ink-enter-1 relative flex items-center w-full bg-surface-card border border-outline rounded-md shadow-[0_1px_2px_rgba(14,14,12,0.04)] transition-colors duration-press ease-press hover:border-outline-strong focus-within:border-focus focus-within:ring-2 focus-within:ring-focus/20">
+        <span class="pl-lg text-on-surface-variant pointer-events-none flex items-center" aria-hidden="true">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </span>
+        <input id="search-input-mobile" type="search" aria-label="Rechercher un client, une prestation, un paiement" placeholder="Rechercher un client, une prestation, un paiement…" class="w-full min-h-[52px] px-md py-md bg-transparent border-0 text-on-surface font-body text-body-md placeholder:text-on-surface-variant focus:outline-none focus:ring-0">
+      </form>
+
+      <section aria-label="Actions principales" class="grid grid-cols-1 gap-md ink-enter ink-enter-2">
+        <!-- COMPONENT: card-interactive -->
+        <button type="button" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group w-full min-h-[96px] bg-primary text-on-primary rounded-lg p-lg flex items-center justify-between gap-md text-left shadow-[0_1px_2px_rgba(14,14,12,0.08)] transition-all duration-150 ease-out hover:-translate-y-[1px] hover:shadow-[0_4px_12px_rgba(14,14,12,0.12)] active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus">
+          <div class="flex flex-col gap-xs">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">Encaisser</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-primary">Paiement client en USD ou CDF</p>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-on-primary shrink-0 transition-transform duration-150 ease-out group-hover:scale-105" aria-hidden="true">payments</span>
+        </button>
+
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group w-full min-h-[96px] bg-surface-card text-on-surface-card border border-outline rounded-lg p-lg flex items-center justify-between gap-md text-left shadow-[0_1px_2px_rgba(14,14,12,0.04)] transition-all duration-150 ease-out hover:-translate-y-[1px] hover:border-outline-strong hover:shadow-[0_4px_12px_rgba(14,14,12,0.06)] active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus">
+          <div class="flex flex-col gap-xs">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Nouvelle prestation</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Enregistrer une commande d&#39;impression</p>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-on-surface-variant shrink-0 transition-colors duration-150 ease-out group-hover:text-on-surface" aria-hidden="true">print</span>
+        </button>
+
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group w-full min-h-[96px] bg-surface-card text-on-surface-card border border-outline rounded-lg p-lg flex items-center justify-between gap-md text-left shadow-[0_1px_2px_rgba(14,14,12,0.04)] transition-all duration-150 ease-out hover:-translate-y-[1px] hover:border-outline-strong hover:shadow-[0_4px_12px_rgba(14,14,12,0.06)] active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus">
+          <div class="flex flex-col gap-xs">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Dépense</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Sortie de caisse avec justificatif</p>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-on-surface-variant shrink-0 transition-colors duration-150 ease-out group-hover:text-on-surface" aria-hidden="true">receipt_long</span>
+        </button>
+
+        <!-- COMPONENT: card-interactive-2 -->
+        <button type="button" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="group w-full min-h-[96px] bg-surface-card text-on-surface-card border border-outline rounded-lg p-lg flex items-center justify-between gap-md text-left shadow-[0_1px_2px_rgba(14,14,12,0.04)] transition-all duration-150 ease-out hover:-translate-y-[1px] hover:border-outline-strong hover:shadow-[0_4px_12px_rgba(14,14,12,0.06)] active:translate-y-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus">
+          <div class="flex flex-col gap-xs">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Nouveau client</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Créer une fiche particulier ou entreprise</p>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-on-surface-variant shrink-0 transition-colors duration-150 ease-out group-hover:text-on-surface" aria-hidden="true">person_add</span>
+        </button>
+      </section>
+
+      <section aria-label="Activité du jour" class="flex flex-col gap-md ink-enter ink-enter-3">
+        <div class="flex items-center gap-sm">
+          <h2 data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-on-surface-variant">Activité du jour</h2>
+          <span class="flex-1 border-t border-dashed border-outline" aria-hidden="true"></span>
+        </div>
+
+        <div class="relative">
+          <span class="pointer-events-none absolute -top-[4px] -left-[4px] w-[8px] h-[8px] border-t border-l border-outline-strong" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute -top-[4px] -right-[4px] w-[8px] h-[8px] border-t border-r border-outline-strong" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute -bottom-[4px] -left-[4px] w-[8px] h-[8px] border-b border-l border-outline-strong" aria-hidden="true"></span>
+          <span class="pointer-events-none absolute -bottom-[4px] -right-[4px] w-[8px] h-[8px] border-b border-r border-outline-strong" aria-hidden="true"></span>
+
+          <ul class="bg-surface-card border border-outline rounded-lg divide-y divide-outline shadow-[0_1px_2px_rgba(14,14,12,0.04)] overflow-hidden">
+            <li class="px-lg py-md flex items-center justify-between gap-md transition-colors duration-press ease-press hover:bg-surface/60">
+              <div class="flex items-center gap-md min-w-0">
+                <span class="material-symbols-outlined text-[18px] text-on-surface-variant shrink-0" aria-hidden="true">payments</span>
+                <div class="flex flex-col min-w-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface truncate">Paiement — Maman Esther</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">11:08</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md font-bold text-success tabular-nums shrink-0">+12,50 USD</span>
+            </li>
+            <li class="px-lg py-md flex items-center justify-between gap-md transition-colors duration-press ease-press hover:bg-surface/60">
+              <div class="flex items-center gap-md min-w-0">
+                <span class="material-symbols-outlined text-[18px] text-on-surface-variant shrink-0" aria-hidden="true">print</span>
+                <div class="flex flex-col min-w-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface truncate">Prestation — IMP-2409 · Hôtel Karibu</span>
+                  <div class="flex items-center gap-sm">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">10:44</span>
+                    <span class="px-sm py-xs rounded-full bg-accent-container text-on-accent-container font-mono text-mono-eyebrow uppercase">à crédit</span>
+                  </div>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md font-bold text-on-surface tabular-nums shrink-0">+35,00 USD</span>
+            </li>
+            <li class="px-lg py-md flex items-center justify-between gap-md transition-colors duration-press ease-press hover:bg-surface/60">
+              <div class="flex items-center gap-md min-w-0">
+                <span class="material-symbols-outlined text-[18px] text-on-surface-variant shrink-0" aria-hidden="true">receipt_long</span>
+                <div class="flex flex-col min-w-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface truncate">Dépense — Papier A4 80g</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">10:12</span>
+                </div>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md font-bold text-error tabular-nums shrink-0">-18 000 CDF</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pt-lg pb-md border-t border-dashed border-outline flex flex-col items-center gap-sm ink-enter ink-enter-3">
+      <!-- COMPONENT: button-secondary -->
+      <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center min-h-[48px] px-xl py-md rounded bg-surface-card text-on-surface-card border border-outline font-label text-label-lg transition-all duration-press ease-press hover:bg-surface-subtle hover:border-outline-strong active:translate-y-[1px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-focus">
+        <span data-design-text-token="label-lg">Clôture de caisse</span>
+      </button>
+      <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-on-surface-variant">Comptoir · Goma</span>
+    </footer>
+  </div>
+
+
+</body></html>

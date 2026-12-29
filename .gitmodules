@@ -1,0 +1,6 @@
+[submodule "go-finances"]
+	path = go-finances
+	url = https://github.com/elongajoel/imprimerie-api.git
+[submodule "finances"]
+	path = finances
+	url = https://github.com/elongajoel/imprimerie-web.git
